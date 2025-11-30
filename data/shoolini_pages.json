@@ -1,0 +1,38 @@
+[
+  {
+    "id": "about",
+    "section": "About Shoolini University",
+    "url": "https://shooliniuniversity.com/about",
+    "content": "Shoolini University is a research-driven private university in Solan, Himachal Pradesh. It has NAAC A++ accreditation and is known for innovation, patents, research publications and global rankings."
+  },
+  {
+    "id": "admissions",
+    "section": "Admissions",
+    "url": "https://shooliniuniversity.com/admissions",
+    "content": "Admissions are open for undergraduate, postgraduate and doctoral programs. Students can apply online. Selection is based on merit, entrance tests and personal interviews."
+  },
+  {
+    "id": "btech_cse",
+    "section": "B.Tech Computer Science Engineering",
+    "url": "https://shooliniuniversity.com/b-tech-computer-science-engineering",
+    "content": "B.Tech CSE covers AI, machine learning, programming, software engineering and modern technologies. Students gain hands-on experience through projects, internships and hackathons."
+  },
+  {
+    "id": "hostel",
+    "section": "Hostel & Campus Life",
+    "url": "https://shooliniuniversity.com/hostel",
+    "content": "Shoolini University provides safe hostels with 24x7 security, Wi-Fi, hygienic food and recreational spaces. The campus supports sports, cultural clubs, gym and library access."
+  },
+  {
+    "id": "placements",
+    "section": "Placements",
+    "url": "https://shooliniuniversity.com/placements",
+    "content": "The placement cell provides training and connects students with national and international companies. Students secure internships and final placements across sectors."
+  },
+  {
+    "id": "bba",
+    "section": "BBA – Bachelor of Business Administration",
+    "url": "https://shooliniuniversity.com/bba",
+    "content": "The BBA program covers management, marketing, finance, entrepreneurship and leadership. Students gain practical exposure through projects, internships and industry interaction."
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "name": "shoolini-webtech-chatbot",
+  "version": "1.0.0",
+  "description": "RAG-based Web Technology project chatbot for Shoolini University",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "natural": "^6.5.0"
+  }
+}
+
